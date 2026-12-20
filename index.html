@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pramod Uppoor | AI Engineer</title>
+<meta name="description" content="Pramod Uppoor is an AI engineer from Mangaluru, India. He builds LLM agents that test, check and correct their own work. See his projects, papers and resume.">
+<meta property="og:title" content="Pramod Uppoor | AI Engineer">
+<meta property="og:description" content="I build AI agents that fix their own mistakes. Projects, papers and resume.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pramoduppoor07.github.io/portfolio/">
+<meta property="og:image" content="https://pramoduppoor07.github.io/portfolio/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://pramoduppoor07.github.io/portfolio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero">
+  <nav class="wrap" aria-label="Main">
+    <a class="me" href="#main">Pramod Uppoor</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a class="wide" href="#papers">Papers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="intro" id="main">
+    <div class="say">
+      <h1>I build AI agents that <del>make</del> <ins>fix</ins> their own mistakes.</h1>
+      <p class="lede">Hi, I'm Pramod, an AI engineer from Mangaluru, India. I build LLM agents and the software around them that tests, checks and corrects what they produce.</p>
+      <div class="actions">
+        <a class="button" href="Pramod_Uppoor_Resume.pdf">View resume (PDF)</a>
+        <a href="https://github.com/pramoduppoor07">GitHub</a>
+        <a href="https://www.linkedin.com/in/pramod-uppoor/">LinkedIn</a>
+      </div>
+    </div>
+    <div class="portrait"><img src="images/pramod.webp" width="1205" height="860" alt="Pramod Uppoor, smiling, in a light blue shirt"></div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap about" id="about" aria-labelledby="h-about">
+    <div>
+      <h2 id="h-about">About me</h2>
+      <p class="big">The part of AI I enjoy most starts when the model gets something wrong.</p>
+      <p>A language model can write a query or a function in seconds. Knowing whether to trust it takes tests, checks and a way to recover, and that is what most of my projects are about.</p>
+      <p>I finished my B.E. in Artificial Intelligence and Machine Learning in 2026. Along the way I published two papers, interned as an AI and Android developer, and my team reached the top 34 at HackToFuture, from 2,148 registrations.</p>
+      <p>I'm looking for a role as an AI engineer, machine learning engineer or software engineer.</p>
+    </div>
+    <div class="off">
+      <h3>When I'm not coding</h3>
+      <ul>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="12" r="6"/><path d="M17 20h14M20 20c0 8-2 12-6 17h20c-4-5-6-9-6-17M11 42h26"/></svg>Chess</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 31 9 10M30 31l9-21M24 30V8M9 10l7-3 8 1 8-1 7 3M14 21h20"/><path d="M17 31h14v3a7 7 0 0 1-14 0z"/></svg>Badminton</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="m29 13 6 6-18 21a4 4 0 0 1-6 0l-2-2a4 4 0 0 1 0-6zM32 16 42 6"/><circle cx="36" cy="35" r="5"/></svg>Cricket</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="20" width="36" height="22" rx="2"/><path d="m6 20-1-7 34-8 2 7zM16 10l5 7M27 8l5 6"/></svg>Movies</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 43S10 29 10 19a14 14 0 0 1 28 0c0 10-14 24-14 24z"/><circle cx="24" cy="19" r="5"/></svg>Travel</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 13C19 9 12 8 5 9v28c7-1 14 0 19 4 5-4 12-5 19-4V9c-7-1-14 0-19 4zM24 13v28"/></svg>Reading blogs</li>
+      </ul>
+      <p>Chess is where I'm patient. Badminton and cricket are where I'm not.</p>
+    </div>
+  </section>
+
+  <section class="dark block" id="projects" aria-labelledby="h-code">
+    <div class="wrap two">
+      <div>
+        <h2 id="h-code">Three agents that write, test and review code</h2>
+        <p class="lede">Give it a task and it loops until the code passes review or it reaches its limit.</p>
+        <div class="steps" id="steps">
+          <button type="button" data-on="gen" aria-pressed="true"><strong>Generator writes it</strong>Code and pytest tests, with context from hybrid RAG over PostgreSQL and pgvector.</button>
+          <button type="button" data-on="gt test" aria-pressed="false"><strong>The sandbox runs it</strong>An isolated container with CPU, memory, process and time limits.</button>
+          <button type="button" data-on="td dt dbg" aria-pressed="false"><strong>Debugger patches it</strong>It diagnoses the failure, applies a fix and runs the tests again.</button>
+          <button type="button" data-on="tr rev rg ra ok" aria-pressed="false"><strong>Analyzer decides</strong>It accepts code only if the tests pass and the review averages at least 7.5 out of 10. If not, the Generator tries again.</button>
+        </div>
+        <div class="why"><h3>The tricky part</h3><p>Models don't always return valid JSON, and one bad reply can stop the whole loop. Each agent checks its reply against a schema and asks for a repair once. The best version so far is always kept, even if the run times out.</p></div>
+        <p class="stack">Python, PostgreSQL, pgvector, Podman, pytest, Streamlit</p>
+        <p class="links"><a href="https://github.com/pramoduppoor07/code-generator-agent">Code on GitHub</a><a href="https://ieeexplore.ieee.org/document/11399205">Read the paper</a></p>
+      </div>
+      <svg class="loop" id="loop" viewBox="0 0 560 420" role="img" aria-label="Generator sends code to the sandbox. Failures go to the Debugger and back. Passing code goes to the Analyzer, which approves it or returns it to the Generator.">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10z"/></marker></defs>
+        <path data-k="gt" marker-end="url(#ar)" d="M204 58H354"/><path data-k="td" marker-end="url(#ar)" d="M420 98V200"/><path data-k="dt" marker-end="url(#ar)" d="M490 202V100"/>
+        <path data-k="tr" marker-end="url(#ar)" d="M356 98 206 206"/><path data-k="rg" marker-end="url(#ar)" d="M60 202V100"/><path data-k="ra" marker-end="url(#ar)" d="M107 280V334"/>
+        <g data-k="gen"><rect x="12" y="20" width="190" height="76" rx="8"/><text x="107" y="65">Generator</text></g>
+        <g data-k="test"><rect x="358" y="20" width="190" height="76" rx="8"/><text x="453" y="65">Sandbox tests</text></g>
+        <g data-k="dbg"><rect x="358" y="204" width="190" height="74" rx="8"/><text x="453" y="248">Debugger</text></g>
+        <g data-k="rev"><rect x="12" y="204" width="190" height="74" rx="8"/><text x="107" y="248">Analyzer</text></g>
+        <g data-k="ok"><rect x="12" y="338" width="190" height="64" rx="32"/><text x="107" y="377">Accepted</text></g>
+        <text class="lab" data-k="td" x="394" y="170">fail</text><text class="lab" data-k="dt" x="520" y="155">retry</text>
+        <text class="lab" data-k="tr" x="256" y="140">pass</text><text class="lab" data-k="rg" x="106" y="155">rejected</text>
+        <text class="lab" data-k="ra" x="156" y="313">approved</text>
+      </svg>
+    </div>
+  </section>
+
+  <div class="wrap block">
+    <article class="two">
+      <div>
+        <h2>Ask a database in plain English</h2>
+        <p class="lede">My text-to-SQL agent writes a query, checks it and runs it read-only. If the query fails, the error goes back to the model so it can correct itself.</p>
+        <ul class="points">
+          <li>Works on your own CSV, Excel or SQLite files.</li>
+          <li>Remembers the conversation, so follow-up questions work.</li>
+          <li>Covered by 53 automated tests that run without an API key.</li>
+        </ul>
+        <div class="why"><h3>The tricky part</h3><p>A model shouldn't be the judge of its own SQL, so a parser checks every query instead. Being too strict also rejected good queries, so I let SQLite have the final say on columns the parser can't be sure about.</p></div>
+        <p class="stack">Python, LangGraph, LangChain, FastAPI, SQLGlot, SQLite</p>
+        <p class="links"><a href="https://github.com/pramoduppoor07/text-to-sql-master">Code on GitHub</a></p>
+      </div>
+      <figure class="guard">
+        <table>
+          <caption>35 queries against the query checker</caption>
+          <tbody>
+          <tr class="bad"><th scope="row">Writes and schema changes</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>10 of 10 blocked</td></tr>
+          <tr class="bad"><th scope="row">Database admin commands</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>5 of 5 blocked</td></tr>
+          <tr class="bad"><th scope="row">Two statements in one</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>3 of 3 blocked</td></tr>
+          <tr class="bad"><th scope="row">Hidden behind comments or odd casing</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>4 of 4 blocked</td></tr>
+          <tr class="bad"><th scope="row">Tables or columns that don't exist</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>3 of 3 blocked</td></tr>
+          <tr class="ok"><th scope="row">Valid queries</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>10 of 10 allowed</td></tr>
+          </tbody>
+        </table>
+        <figcaption>This tests the safety check, not how often the model answers correctly. <a href="checks/sql_guard_check.py">See the queries</a></figcaption>
+      </figure>
+    </article>
+    <article class="two flip">
+      <figure class="extract">
+        <div class="receipt">
+          <p><span>Notebooks</span><span>240.00</span></p>
+          <p><span>Desk lamp</span><span>900.00</span></p>
+          <p class="t"><span>Subtotal</span><mark>1240.00</mark></p>
+        </div>
+<pre>{
+  "doc_type": "receipt",
+  "line_items": [2 items],
+  "subtotal": 1240.00,
+  "flags": [
+    <b>"Subtotal mismatch:
+     stated 1240.0, computed
+     from line items 1140.0"</b>
+  ]
+}</pre>
+        <figcaption>Illustration: a receipt whose subtotal doesn't match its items.</figcaption>
+      </figure>
+      <div>
+        <h2>Invoices in, checked data out</h2>
+        <p class="lede">My document extraction agent turns invoices, receipts and purchase orders into structured JSON.</p>
+        <ul class="points">
+          <li>Reads digital PDFs directly and sends scans and photos through OCR.</li>
+          <li>Flags missing fields, invalid dates and totals that don't add up.</li>
+        </ul>
+        <p class="stack">Python, Groq API, Tesseract OCR, Pydantic, Docker, Streamlit</p>
+        <p class="links"><a href="https://github.com/pramoduppoor07/document-extraction-agent">Code on GitHub</a></p>
+      </div>
+    </article>
+    <article class="two">
+      <div>
+        <h2>Health tracking that works offline</h2>
+        <p class="lede">Arogya-Sahaya Local is an Android app I built during my internship for elderly people in rural areas, where the network can't be relied on.</p>
+        <ul class="points">
+          <li>Medicine reminders that are set again after the phone restarts.</li>
+          <li>Daily blood pressure, heart rate, sugar and weight, with seven-day trends.</li>
+          <li>An SOS countdown that opens the phone dialer.</li>
+        </ul>
+        <p class="stack">Kotlin, Jetpack Compose, Room</p>
+        <p class="links"><a href="https://github.com/pramoduppoor07/ArogyaSahayaLocal">Code on GitHub</a></p>
+      </div>
+      <figure class="app">
+        <div class="phone">
+          <p class="hi">Today's medicines</p>
+          <div><span>Morning</span><strong>Blood pressure tablet</strong><em>Taken</em></div>
+          <div><span>Afternoon</span><strong>Vitamin D</strong><em>Taken</em></div>
+          <div class="next"><span>Night</span><strong>Diabetes tablet</strong><em>Next</em></div>
+          <p class="sos">SOS</p>
+        </div>
+        <figcaption>Illustration of the medicine screen, not a screenshot.</figcaption>
+      </figure>
+    </article>
+    <article class="two flip">
+      <ol class="talk">
+        <li><svg viewBox="0 0 120 48" preserveAspectRatio="none" aria-hidden="true"><path d="M6 20v8M18 12v24M30 4v40M42 16v16M54 8v32M66 18v12M78 10v28M90 2v44M102 14v20M114 21v6" stroke="#18202f" stroke-width="5"/></svg><div><h3>Whisper listens</h3>Speech becomes text.</div></li>
+        <li><svg viewBox="0 0 120 48" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10h104M4 24h84M4 38h60" stroke="#18202f" stroke-width="5"/></svg><div><h3>Gemini answers</h3>Text becomes a reply.</div></li>
+        <li><svg viewBox="0 0 120 48" preserveAspectRatio="none" aria-hidden="true"><path d="M6 18v12M18 6v36M30 14v20M42 2v44M54 10v28M66 17v14M78 5v38M90 12v24M102 19v10M114 21v6" stroke="#ffc629" stroke-width="7"/></svg><div><h3>Text-to-speech replies</h3>The reply is read aloud.</div></li>
+      </ol>
+      <div>
+        <h2>A voice assistant, end to end</h2>
+        <p class="lede">Ask a question out loud and hear the answer. Separate speech and language components are connected through REST APIs.</p>
+        <p class="stack">Python, OpenAI Whisper, Gemini API, text-to-speech</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="wrap">
+    <section class="band side" id="skills" aria-labelledby="h-skills">
+      <h2 id="h-skills">Skills, and where I used them</h2>
+      <div class="skills">
+        <table>
+          <thead><tr><th scope="col">Skill</th><th scope="col">Used in</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">LangGraph, LangChain</th><td>SQL agent</td></tr>
+            <tr><th scope="row">Multi-agent systems, RAG, pgvector</th><td>Code generator</td></tr>
+            <tr><th scope="row">FastAPI, REST APIs</th><td>SQL agent, voice assistant</td></tr>
+            <tr><th scope="row">PostgreSQL, SQLite</th><td>Code generator, SQL agent</td></tr>
+            <tr><th scope="row">Docker, Podman</th><td>Code generator, document extraction</td></tr>
+            <tr><th scope="row">Speech recognition</th><td>Voice assistant</td></tr>
+            <tr><th scope="row">Kotlin, Jetpack Compose, Room</th><td>Arogya-Sahaya Local</td></tr>
+          </tbody>
+        </table>
+        <p class="stack">I also work with Hugging Face Transformers, fine-tuning, text classification and summarization. Earlier ML projects are <a href="https://github.com/pramoduppoor07?tab=repositories">on GitHub</a>.</p>
+      </div>
+    </section>
+
+    <section class="band side" id="experience" aria-labelledby="h-exp">
+      <h2 id="h-exp">Experience and education</h2>
+      <div class="rows">
+        <div>
+          <h3>AI and Android Development Intern, MindMatrix</h3>
+          <p class="meta">February to May 2026</p>
+          <p>Designed and built Arogya-Sahaya Local, the offline-first health app shown above, in Kotlin with Jetpack Compose and an on-device Room database.</p>
+        </div>
+        <div>
+          <h3>B.E. in Artificial Intelligence and Machine Learning</h3>
+          <p class="meta">Alva's Institute of Engineering and Technology, Moodbidri, 2026</p>
+        </div>
+        <div>
+          <h3>Top 34 teams of 2,148 registrations at HackToFuture</h3>
+          <p class="meta">National-level hackathon</p>
+        </div>
+        <div>
+          <h3>Certifications and practice</h3>
+          <p>Python and Cloud Computing (NPTEL), Machine Learning (Infosys Springboard), and 100+ problems solved on LeetCode.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band side" id="papers" aria-labelledby="h-papers">
+      <h2 id="h-papers">Published papers</h2>
+      <div class="rows">
+        <div>
+          <h3><a href="https://ieeexplore.ieee.org/document/11399205">Collaborative Multi-Agent Framework for Autonomous Code Generation and Debugging</a></h3>
+          <p class="meta">Research paper, IEEE 9th International Conference on Information and Communication Technology (CICT), 2025</p>
+          <p>The research behind my code generator: splitting the work between agents that write, debug and review code, so that each one checks the others.</p>
+        </div>
+        <div>
+          <h3><a href="https://ieeexplore.ieee.org/abstract/document/11200906">Blockchain in Disaster Management: A Systematic Review of Emerging Frameworks, Applications, and Future Directions</a></h3>
+          <p class="meta">Review paper, 4th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA), 2025</p>
+          <p>A survey of how blockchain is being proposed for disaster management, the frameworks behind it, and where research could go next.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<section class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <h2 id="h-contact">Hiring an AI or software engineer? Let's talk.</h2>
+    <a class="mail" href="mailto:pramoduppoor66@gmail.com">pramoduppoor66@gmail.com</a>
+    <div class="actions">
+      <a class="button" href="Pramod_Uppoor_Resume.pdf">View resume (PDF)</a>
+      <a href="https://github.com/pramoduppoor07">GitHub</a>
+      <a href="https://www.linkedin.com/in/pramod-uppoor/">LinkedIn</a>
+    </div>
+    <footer>Pramod Uppoor, 2026</footer>
+  </div>
+</section>
+</body>
+</html>
