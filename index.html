@@ -99,6 +99,46 @@
   </section>
 
   <div class="wrap block">
+    <article class="two flip">
+      <figure class="sure">
+        <h3>What the model says, and how sure it is</h3>
+        <ul>
+          <li>
+            <p class="q">I lost my card yesterday, what should I do?</p>
+            <div class="bar" aria-hidden="true"><i style="width:97%"></i></div>
+            <p class="a"><strong>Lost or stolen card</strong><span>97% sure</span></p>
+          </li>
+          <li>
+            <p class="q">How do I change my PIN?</p>
+            <div class="bar" aria-hidden="true"><i style="width:100%"></i></div>
+            <p class="a"><strong>Change PIN</strong><span>100% sure</span></p>
+          </li>
+          <li class="human">
+            <p class="q">What is the weather today?</p>
+            <div class="bar" aria-hidden="true"><i style="width:53%"></i></div>
+            <p class="a"><strong>Not sure, sent to a human</strong><span>53% sure</span></p>
+          </li>
+          <li class="miss">
+            <p class="q">is android better than iphone</p>
+            <div class="bar" aria-hidden="true"><i style="width:98%"></i></div>
+            <p class="a"><strong>Apple Pay or Google Pay (wrong)</strong><span>98% sure</span></p>
+          </li>
+        </ul>
+        <figcaption>Real scores from the model. The line marks the 90% it needs to answer. The last one is a mistake the rule doesn't catch.</figcaption>
+      </figure>
+      <div>
+        <h2>A support assistant that knows when it isn't sure</h2>
+        <p class="lede">I fine-tuned DistilBERT to sort banking messages into 77 categories. If it's less than 90% sure, the message goes to a human instead.</p>
+        <ul class="points">
+          <li>93.4% accuracy on 3,076 unseen messages, up from 87.8% with a simple baseline.</li>
+          <li>With the 90% rule, it answers 90.2% of messages and gets 97.4% of those right.</li>
+          <li>It caught 938 of 1,000 off-topic messages.</li>
+        </ul>
+        <div class="why"><h3>The tricky part</h3><p>The model reacts to familiar words, so some off-topic messages still get a confident wrong answer. A higher limit wouldn't fix that. Training it on off-topic examples is what I'd try next.</p></div>
+        <p class="stack">Python, Hugging Face Transformers, DistilBERT, scikit-learn, Streamlit</p>
+        <p class="links"><a href="https://pramod-customer-support.streamlit.app/">Try the live demo</a><a href="https://github.com/pramoduppoor07/customer-support-assistant">Code on GitHub</a></p>
+      </div>
+    </article>
     <article class="two">
       <div>
         <h2>Ask a database in plain English</h2>
@@ -203,6 +243,7 @@
           <tbody>
             <tr><th scope="row">LangGraph, LangChain</th><td>SQL agent</td></tr>
             <tr><th scope="row">Multi-agent systems, RAG, pgvector</th><td>Code generator</td></tr>
+            <tr><th scope="row">Hugging Face Transformers, fine-tuning, text classification</th><td>Customer support assistant</td></tr>
             <tr><th scope="row">FastAPI, REST APIs</th><td>SQL agent, voice assistant</td></tr>
             <tr><th scope="row">PostgreSQL, SQLite</th><td>Code generator, SQL agent</td></tr>
             <tr><th scope="row">Docker, Podman</th><td>Code generator, document extraction</td></tr>
@@ -210,7 +251,7 @@
             <tr><th scope="row">Kotlin, Jetpack Compose, Room</th><td>Arogya-Sahaya Local</td></tr>
           </tbody>
         </table>
-        <p class="stack">I also work with Hugging Face Transformers, fine-tuning, text classification and summarization. Earlier ML projects are <a href="https://github.com/pramoduppoor07?tab=repositories">on GitHub</a>.</p>
+        <p class="stack">I'm currently learning text summarization. Earlier ML projects are <a href="https://github.com/pramoduppoor07?tab=repositories">on GitHub</a>.</p>
       </div>
     </section>
 
