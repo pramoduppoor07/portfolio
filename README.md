@@ -11,8 +11,8 @@ My personal site: who I am, what I've built, and how to reach me.
 | Project | What it does |
 |---|---|
 | [Multi-agent code generator](https://github.com/pramoduppoor07/code-generator-agent) | Three agents write, test and review code in a loop |
-| [Customer support assistant](https://github.com/pramoduppoor07/customer-support-assistant) ([live demo](https://pramod-customer-support.streamlit.app/)) | Sorts banking messages with a fine-tuned DistilBERT, and passes unclear ones to a human |
 | [Text-to-SQL agent](https://github.com/pramoduppoor07/text-to-sql-master) | Answers questions about a database and corrects its own failed queries |
+| [Customer support assistant](https://github.com/pramoduppoor07/customer-support-assistant) ([live demo](https://pramod-customer-support.streamlit.app/)) | Sorts banking messages with a fine-tuned DistilBERT, and passes unclear ones to a human |
 | [Document extraction agent](https://github.com/pramoduppoor07/document-extraction-agent) | Turns invoices, receipts and purchase orders into checked JSON |
 | [Arogya-Sahaya Local](https://github.com/pramoduppoor07/ArogyaSahayaLocal) | Offline-first Android health app for elderly people in rural areas |
 

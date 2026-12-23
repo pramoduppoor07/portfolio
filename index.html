@@ -100,6 +100,46 @@
 
   <div class="wrap block">
     <article class="two flip">
+      <figure class="guard">
+        <table>
+          <caption>35 queries against the query checker</caption>
+          <tbody>
+          <tr class="bad"><th scope="row">Writes and schema changes</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>10 of 10 blocked</td></tr>
+          <tr class="bad"><th scope="row">Database admin commands</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>5 of 5 blocked</td></tr>
+          <tr class="bad"><th scope="row">Two statements in one</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>3 of 3 blocked</td></tr>
+          <tr class="bad"><th scope="row">Hidden behind comments or odd casing</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>4 of 4 blocked</td></tr>
+          <tr class="bad"><th scope="row">Tables or columns that don't exist</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>3 of 3 blocked</td></tr>
+          <tr class="ok"><th scope="row">Valid queries</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>10 of 10 allowed</td></tr>
+          </tbody>
+        </table>
+        <figcaption>This tests the safety check, not how often the model answers correctly. <a href="checks/sql_guard_check.py">See the queries</a></figcaption>
+      </figure>
+      <div>
+        <h2>Ask a database in plain English</h2>
+        <p class="lede">My text-to-SQL agent writes a query, checks it and runs it read-only. If the query fails, the error goes back to the model so it can correct itself.</p>
+        <ul class="points">
+          <li>Works on your own CSV, Excel or SQLite files.</li>
+          <li>Remembers the conversation, so follow-up questions work.</li>
+          <li>Covered by 53 automated tests that run without an API key.</li>
+        </ul>
+        <div class="why"><h3>The tricky part</h3><p>A model shouldn't be the judge of its own SQL, so a parser checks every query instead. Being too strict also rejected good queries, so I let SQLite have the final say on columns the parser can't be sure about.</p></div>
+        <p class="stack">Python, LangGraph, LangChain, FastAPI, SQLGlot, SQLite</p>
+        <p class="links"><a href="https://github.com/pramoduppoor07/text-to-sql-master">Code on GitHub</a></p>
+      </div>
+    </article>
+    <article class="two">
+      <div>
+        <h2>A support assistant that knows when it isn't sure</h2>
+        <p class="lede">I fine-tuned DistilBERT to sort banking messages into 77 categories. If it's less than 90% sure, the message goes to a human instead.</p>
+        <ul class="points">
+          <li>93.4% accuracy on 3,076 unseen messages, up from 87.8% with a simple baseline.</li>
+          <li>With the 90% rule, it answers 90.2% of messages and gets 97.4% of those right.</li>
+          <li>It caught 938 of 1,000 off-topic messages.</li>
+        </ul>
+        <div class="why"><h3>The tricky part</h3><p>The model reacts to familiar words, so some off-topic messages still get a confident wrong answer. A higher limit wouldn't fix that. Training it on off-topic examples is what I'd try next.</p></div>
+        <p class="stack">Python, Hugging Face Transformers, DistilBERT, scikit-learn, Streamlit</p>
+        <p class="links"><a href="https://pramod-customer-support.streamlit.app/">Try the live demo</a><a href="https://github.com/pramoduppoor07/customer-support-assistant">Code on GitHub</a></p>
+      </div>
       <figure class="sure">
         <h3>What the model says, and how sure it is</h3>
         <ul>
@@ -125,46 +165,6 @@
           </li>
         </ul>
         <figcaption>Real scores from the model. The line marks the 90% it needs to answer. The last one is a mistake the rule doesn't catch.</figcaption>
-      </figure>
-      <div>
-        <h2>A support assistant that knows when it isn't sure</h2>
-        <p class="lede">I fine-tuned DistilBERT to sort banking messages into 77 categories. If it's less than 90% sure, the message goes to a human instead.</p>
-        <ul class="points">
-          <li>93.4% accuracy on 3,076 unseen messages, up from 87.8% with a simple baseline.</li>
-          <li>With the 90% rule, it answers 90.2% of messages and gets 97.4% of those right.</li>
-          <li>It caught 938 of 1,000 off-topic messages.</li>
-        </ul>
-        <div class="why"><h3>The tricky part</h3><p>The model reacts to familiar words, so some off-topic messages still get a confident wrong answer. A higher limit wouldn't fix that. Training it on off-topic examples is what I'd try next.</p></div>
-        <p class="stack">Python, Hugging Face Transformers, DistilBERT, scikit-learn, Streamlit</p>
-        <p class="links"><a href="https://pramod-customer-support.streamlit.app/">Try the live demo</a><a href="https://github.com/pramoduppoor07/customer-support-assistant">Code on GitHub</a></p>
-      </div>
-    </article>
-    <article class="two">
-      <div>
-        <h2>Ask a database in plain English</h2>
-        <p class="lede">My text-to-SQL agent writes a query, checks it and runs it read-only. If the query fails, the error goes back to the model so it can correct itself.</p>
-        <ul class="points">
-          <li>Works on your own CSV, Excel or SQLite files.</li>
-          <li>Remembers the conversation, so follow-up questions work.</li>
-          <li>Covered by 53 automated tests that run without an API key.</li>
-        </ul>
-        <div class="why"><h3>The tricky part</h3><p>A model shouldn't be the judge of its own SQL, so a parser checks every query instead. Being too strict also rejected good queries, so I let SQLite have the final say on columns the parser can't be sure about.</p></div>
-        <p class="stack">Python, LangGraph, LangChain, FastAPI, SQLGlot, SQLite</p>
-        <p class="links"><a href="https://github.com/pramoduppoor07/text-to-sql-master">Code on GitHub</a></p>
-      </div>
-      <figure class="guard">
-        <table>
-          <caption>35 queries against the query checker</caption>
-          <tbody>
-          <tr class="bad"><th scope="row">Writes and schema changes</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>10 of 10 blocked</td></tr>
-          <tr class="bad"><th scope="row">Database admin commands</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>5 of 5 blocked</td></tr>
-          <tr class="bad"><th scope="row">Two statements in one</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>3 of 3 blocked</td></tr>
-          <tr class="bad"><th scope="row">Hidden behind comments or odd casing</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>4 of 4 blocked</td></tr>
-          <tr class="bad"><th scope="row">Tables or columns that don't exist</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>3 of 3 blocked</td></tr>
-          <tr class="ok"><th scope="row">Valid queries</th><td><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>10 of 10 allowed</td></tr>
-          </tbody>
-        </table>
-        <figcaption>This tests the safety check, not how often the model answers correctly. <a href="checks/sql_guard_check.py">See the queries</a></figcaption>
       </figure>
     </article>
     <article class="two flip">
